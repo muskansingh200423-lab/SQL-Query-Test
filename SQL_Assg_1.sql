@@ -1,5 +1,5 @@
-create database SQL_test;
-use SQL_test;
+create database SQL_Assg_1;
+use SQL_Assg_1;
 
 --create a table named employees.
 CREATE TABLE employees (
