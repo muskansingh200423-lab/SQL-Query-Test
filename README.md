@@ -1,58 +1,95 @@
-# SQL-Query-Test
+# SQL Query Projects – SSMS
 
-SQL Employee Management System Project
+## Introduction
 
-Project Description
+This repository contains SQL projects developed using SQL Server Management Studio (SSMS). The projects focus on database creation, data manipulation, and analytical query execution using real-world business scenarios. These assignments helped strengthen my understanding of SQL concepts and database management techniques.
 
-This project is based on an Employee Management System database developed using SQL Server. The project demonstrates various SQL operations used to manage employee information, update records, retrieve data, and generate reports for business analysis.
+---
 
-Objectives
+# Assignment 1 – Employee Management System
 
-- To understand database creation and management.
-- To perform CRUD operations using SQL.
-- To analyze employee data using aggregate functions.
-- To generate meaningful reports from organizational data.
+## Key Concepts Covered
 
-Topics Included
+* Database Creation
+* Table Design and Data Insertion
+* Data Modification (UPDATE)
+* Data Deletion (DELETE)
+* Filtering Records using WHERE Clause
+* Aggregate Functions
+* GROUP BY Operations
+* Sorting Data
+* Top-N Queries
 
-- CREATE TABLE Statement
-- INSERT INTO Statement
-- UPDATE Statement
-- DELETE Statement
-- WHERE Clause
-- ORDER BY Clause
-- GROUP BY Clause
-- Aggregate Functions (COUNT, SUM, AVG, MAX, MIN)
-- Top N Queries
-- Data Analysis Queries
+## Queries Performed
 
-Database Table
+1. Create Employee Table
+2. Insert Employee Details
+3. Update Employee Information
+4. Delete Employee Records
+5. Retrieve Employees Based on Salary Criteria
+6. Display Employees by Department
+7. Count Employees Department-wise
+8. Calculate Average Salary by Department
+9. Find Highest and Lowest Salary
+10. Display Top 3 Highest Paid Employees
+11. Analyze Project Status
+12. Generate Employee Summary Reports
 
-Employee_Management
+---
 
-SQL Queries Performed
+# Assignment 2 – Banking Management System
 
-1. Create Employee Management Table
-2. Add Employee Records
-3. Modify Employee Salary
-4. Change Employee Department
-5. Delete Employee Information
-6. Display Employees with High Salary
-7. Search Employees by City
-8. Count Employees Department-wise
-9. Calculate Department-wise Total Salary
-10. Find Average Salary by Department
-11. Display Top 3 Highest Paid Employees
-12. Find Employees Working on Completed Projects
-13. Retrieve Active Project Details
-14. Department Performance Report
-15. Employee Data Summary Report
+## Key Concepts Covered
 
-Software Used
+* Relational Database Management
+* Customer and Account Management
+* SQL Joins
+* Aggregate Functions
+* Subqueries
+* Window Functions
+* Ranking Functions
+* Financial Data Analysis
 
-- SQL Server
-- SQL Server Management Studio (SSMS)
+## Queries Performed
 
-Conclusion
+1. Create Customers, Accounts and Transactions Tables
+2. Insert Banking Records
+3. Display Customer Account Information
+4. Calculate Total Account Balances
+5. Rank Customers Based on Balance
+6. Apply DENSE_RANK() for Customer Ranking
+7. Analyze Transactions using LAG()
+8. Analyze Transactions using LEAD()
+9. Generate Running Balance Reports
+10. Find Second Highest Account Balance
+11. Identify Active Customers
+12. Customer-wise Transaction Analysis
+13. Minimum and Maximum Transaction Reports
+14. Banking Performance Analysis
 
-This project helped in understanding SQL concepts such as data manipulation, filtering, grouping, sorting, and report generation. It provides practical experience in managing employee-related information through database operations.
+---
+
+## Tools and Technologies
+
+* Microsoft SQL Server
+* SQL Server Management Studio (SSMS)
+* SQL Language
+
+## Skills Gained
+
+Through these projects, I developed practical knowledge of:
+
+* SQL Database Design
+* Data Manipulation Language (DML)
+* Aggregate Functions
+* Data Filtering and Sorting
+* SQL Joins
+* Subqueries
+* Window Functions
+* Ranking Techniques
+* Data Analysis and Reporting
+* Database Management
+
+## Author
+
+**Muskan Singh**
